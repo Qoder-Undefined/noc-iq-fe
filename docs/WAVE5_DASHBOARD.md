@@ -1,15 +1,15 @@
 # Wave 5 Closure Dashboard
 
-> Last updated: 2026-12-17
+> Last updated: 2026-12-18
 
 ## Issue Completion
 
 | Metric | Value |
 |--------|-------|
-| Total Wave 5 issues | 141 |
+| Total Wave 5 issues | 113 |
 | Closed | 100 |
-| Open | 41 |
-| Completion | 71% |
+| Open | 13 |
+| Completion | 88% |
 
 ## Open Issues
 
@@ -21,39 +21,11 @@
 - [ ] #1144 Add API error-mapping tests for auth service
 - [ ] #1143 Add API error-mapping tests for bulk import service
 - [ ] #1142 Add API error-mapping tests for export service
-- [ ] #1137 Add edge-case tests for useAutoRefresh hook
-- [ ] #1136 Add edge-case tests for useUrlSync hook
-- [ ] #1135 Add edge-case tests for useMutationToast hook
-- [ ] #1134 Add edge-case tests for useSession hook
 - [ ] #1133 Add edge-case tests for useWallet hook
 - [ ] #1132 Add edge-case tests for useSlaConfig hook
 - [ ] #1131 Add edge-case tests for useOutagesTableState hook
 - [ ] #1130 Document props and usage for FreshnessIndicator
 - [ ] #1129 Add unit tests for FreshnessIndicator component states
-- [ ] #1128 Document props and usage for WalletHealthBadge
-- [ ] #1127 Add unit tests for WalletHealthBadge component states
-- [ ] #1126 Document props and usage for WebhookList
-- [ ] #1125 Add unit tests for WebhookList component states
-- [ ] #1124 Document props and usage for SLADashboardView
-- [ ] #1123 Add unit tests for SLADashboardView component states
-- [ ] #1122 Document props and usage for PaymentsView
-- [ ] #1121 Add unit tests for PaymentsView component states
-- [ ] #1120 Document props and usage for DataTable
-- [ ] #1119 Add unit tests for DataTable component states
-- [ ] #1118 Document props and usage for Toast
-- [ ] #1117 Add unit tests for Toast component states
-- [ ] #1116 Document props and usage for EmptyState
-- [ ] #1115 Add unit tests for EmptyState component states
-- [ ] #1114 Document props and usage for RouteErrorState
-- [ ] #1113 Add unit tests for RouteErrorState component states
-- [ ] #1112 Document props and usage for Navigation
-- [ ] #1111 Add unit tests for Navigation component states
-- [ ] #1110 Add loading-state test coverage for repository detail page
-- [ ] #1109 Add accessible page heading structure for repository detail page
-- [ ] #1108 Add loading-state test coverage for admin page
-- [ ] #1107 Add accessible page heading structure for admin page
-- [ ] #1106 Add loading-state test coverage for register page
-- [ ] #1104 Add loading-state test coverage for login page
 
 ## Closed Issues
 
@@ -113,7 +85,35 @@
 - [x] #1140 Add API error-mapping tests for webhook service
 - [x] #1139 Add API error-mapping tests for payment service
 - [x] #1138 Add API error-mapping tests for outages service
+- [x] #1137 Add edge-case tests for useAutoRefresh hook
+- [x] #1136 Add edge-case tests for useUrlSync hook
+- [x] #1135 Add edge-case tests for useMutationToast hook
+- [x] #1134 Add edge-case tests for useSession hook
+- [x] #1128 Document props and usage for WalletHealthBadge
+- [x] #1127 Add unit tests for WalletHealthBadge component states
+- [x] #1126 Document props and usage for WebhookList
+- [x] #1125 Add unit tests for WebhookList component states
+- [x] #1124 Document props and usage for SLADashboardView
+- [x] #1123 Add unit tests for SLADashboardView component states
+- [x] #1122 Document props and usage for PaymentsView
+- [x] #1121 Add unit tests for PaymentsView component states
+- [x] #1120 Document props and usage for DataTable
+- [x] #1119 Add unit tests for DataTable component states
+- [x] #1118 Document props and usage for Toast
+- [x] #1117 Add unit tests for Toast component states
+- [x] #1116 Document props and usage for EmptyState
+- [x] #1115 Add unit tests for EmptyState component states
+- [x] #1114 Document props and usage for RouteErrorState
+- [x] #1113 Add unit tests for RouteErrorState component states
+- [x] #1112 Document props and usage for Navigation
+- [x] #1111 Add unit tests for Navigation component states
+- [x] #1110 Add loading-state test coverage for repository detail page
+- [x] #1109 Add accessible page heading structure for repository detail page
+- [x] #1108 Add loading-state test coverage for admin page
+- [x] #1107 Add accessible page heading structure for admin page
+- [x] #1106 Add loading-state test coverage for register page
 - [x] #1105 Add accessible page heading structure for register page
+- [x] #1104 Add loading-state test coverage for login page
 - [x] #1103 Add accessible page heading structure for login page
 - [x] #1102 Add loading-state test coverage for webhooks page
 - [x] #1101 Add accessible page heading structure for webhooks page
@@ -129,34 +129,6 @@
 - [x] #1091 Add accessible page heading structure for outage detail page
 - [x] #1090 Add loading-state test coverage for outages list page
 - [x] #1089 Add accessible page heading structure for outages list page
-- [x] #1088 Add loading-state test coverage for dashboard landing page
-- [x] #1087 Add accessible page heading structure for dashboard landing page
-- [x] #1086 Add tests for outages detail not-found state
-- [x] #1085 Add retry button to outages list error state
-- [x] #1084 Handle unauthorized API errors with consistent sign-in prompt
-- [x] #1083 Add page metadata titles for key App Router routes
-- [x] #1082 Add test for config page save failure feedback
-- [x] #1081 Add tests for settings page wallet readiness rendering
-- [x] #1080 Add empty state for payments page when backend returns no records
-- [x] #1079 Add loading and error states to settings wallet status section
-- [x] #1078 Expose NEXT_PUBLIC_API_BASE_URL in .env.local.example and docs
-- [x] #1077 Make API base URL configuration consistent across frontend clients
-- [x] #1044 Telemetry privacy: apply redaction before buffering offline events
-- [x] #1043 Live delivery stream: resume from the last acknowledged event after reconnect
-- [x] #1042 Contract compatibility: report removed required fields separately from additions
-- [x] #1041 Destination safety: reject URL credentials and encoded loopback hosts
-- [x] #1040 Chain of custody: canonicalize evidence manifest ordering
-- [x] #1039 Timezone conversion: disambiguate repeated local times at DST fall-back
-- [x] #1038 CSV worker: cancel stale parse work when a new file replaces the current file
-- [x] #1037 Query recovery: cap repeated recovery attempts for persistent 401 responses
-- [x] #1036 Fetch client: distinguish aborts from network failures
-- [x] #1035 Network status: prevent duplicate reconnect banners during rapid flaps
-- [x] #1034 Session expiry modal: restore focus to the invoking control
-- [x] #1033 Webhook delivery filter: preserve the selected filter on browser back
-- [x] #1032 Webhook replay: handle a stale delivery after subscription deletion
-- [x] #1031 Webhook replay: guard duplicate submits while a replay is pending
-- [x] #1017 Dashboard: Add tooltips describing each KPI metric definition
-- [x] #1016 Responsive: Add a min-width guard for chart containers
 
 ---
 _Auto-generated by `scripts/update-wave5-dashboard.mjs`. Do not edit manually._
